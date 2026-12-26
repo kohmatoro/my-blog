@@ -37,7 +37,6 @@ export function getAllPosts() {
                 description: gray.data.description,
                 category: gray.data.category,
                 date: gray.data.date,
-                thumbnail: gray.data.thumbnail,
                 content: gray.content,
             };
 
@@ -65,7 +64,6 @@ export function getPostBySlug(slug: string) {
         description: gray.data.description,
         category: gray.data.category,
         date: gray.data.date,
-        thumbnail: gray.data.thumbnail,
         content: gray.content,
     };
 }

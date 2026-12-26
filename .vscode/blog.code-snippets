@@ -1,0 +1,22 @@
+{
+  "Matoro 블로그 글": {
+    "scope": "markdown",
+    "prefix": "post",
+    "description": "새 게시글의 제목, 요약, 카테고리와 작성일을 입력합니다.",
+    "body": [
+      "---",
+      "",
+      "title: \"${1:글 제목}\"",
+      "",
+      "description: \"${2:한 줄 요약}\"",
+      "",
+      "category: \"${3|music,tech,life|}\"",
+      "",
+      "date: \"$CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE\"",
+      "",
+      "---",
+      "",
+      "$0"
+    ]
+  }
+}

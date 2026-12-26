@@ -4,11 +4,9 @@ title: "마크다운 사용법입니다"
 
 description: "테스트"
 
-category: "포스트"
+category: "life"
 
 date: "2026-05-30"
-
-thumbnail: "/images/posts/markdown-syntax-guide/markdown-guide-thumbnail.png"
 
 ---
 
