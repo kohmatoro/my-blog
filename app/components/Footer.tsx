@@ -16,27 +16,25 @@ export default function Footer() {
     return (
         <footer className="pt-8 pb-7 text-white">
             <div className="site-column">
-                <div className="max-w-[720px]">
-                    <div className="border-b border-white/70 pb-3">
-                        <Image
-                            src="/logo-footer-outline.svg"
-                            alt="Matoro"
-                            width={770}
-                            height={51}
-                            className="h-auto w-full"
-                        />
-                    </div>
+                <div className="border-b border-white/70 pb-3">
+                    <Image
+                        src="/logo-footer-outline.svg"
+                        alt="Matoro"
+                        width={770}
+                        height={51}
+                        className="h-auto w-full"
+                    />
+                </div>
 
-                    <div className="flex flex-col gap-4 pt-5 sm:flex-row sm:items-center sm:justify-between">
-                        <ul className="flex items-center gap-5 sm:pl-2">
-                            <li><a href="mailto:kohmatoro@gmail.com" aria-label="이메일" className="block transition-opacity hover:opacity-65"><MailIcon /></a></li>
-                            <li><a href="https://www.instagram.com/garden_koh" aria-label="인스타그램" className="block transition-opacity hover:opacity-65"><InstagramIcon /></a></li>
-                            <li><a href="https://github.com/kohmatoro" aria-label="깃허브" className="block transition-opacity hover:opacity-65"><GithubIcon /></a></li>
-                        </ul>
-                        <p className="text-[12px] text-white/90 sm:text-[14px]">
-                            ©2026 matoro. All rights reserved
-                        </p>
-                    </div>
+                <div className="flex flex-col gap-4 pt-5 sm:flex-row sm:items-center sm:justify-between">
+                    <ul className="flex items-center gap-5 sm:pl-2">
+                        <li><a href="mailto:kohmatoro@gmail.com" aria-label="이메일" className="block transition-opacity hover:opacity-65"><MailIcon /></a></li>
+                        <li><a href="https://www.instagram.com/garden_koh" aria-label="인스타그램" className="block transition-opacity hover:opacity-65"><InstagramIcon /></a></li>
+                        <li><a href="https://github.com/kohmatoro" aria-label="깃허브" className="block transition-opacity hover:opacity-65"><GithubIcon /></a></li>
+                    </ul>
+                    <p className="text-[12px] text-white/90 sm:text-[14px]">
+                        ©2026 matoro. All rights reserved
+                    </p>
                 </div>
             </div>
         </footer>
