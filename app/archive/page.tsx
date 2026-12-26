@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { archiveCategories, getPostCategory } from "@/lib/categories";
+import ArchiveFilters from "./ArchiveFilters";
 import { getAllPosts } from "@/lib/posts";
 import { postDetailHref } from "@/lib/post-links";
 
@@ -22,8 +23,6 @@ export default async function Archive({
         else postsByYear.set(year, [post]);
     }
 
-    const filters = ["all", ...archiveCategories.map(({ id }) => id)];
-
     return (
         <section className="site-column pt-4 pb-16">
             <h1 className="flex items-center gap-2 text-xl font-semibold">
@@ -31,21 +30,7 @@ export default async function Archive({
                 {selected && <><span aria-hidden="true">›</span>{selected.id}</>}
             </h1>
 
-            <nav aria-label="카테고리 필터" className="mt-7 flex flex-wrap gap-2">
-                {filters.map((id) => {
-                    const active = id === (selected?.id ?? "all");
-                    return (
-                        <Link
-                            key={id}
-                            href={id === "all" ? "/archive" : `/archive?category=${id}`}
-                            aria-current={active ? "page" : undefined}
-                            className={`rounded-full border border-white/10 px-3 py-1.5 text-xs ${active ? "bg-white text-black" : "text-white/80 hover:border-white/50"}`}
-                        >
-                            {id}
-                        </Link>
-                    );
-                })}
-            </nav>
+            <ArchiveFilters selected={selected?.id ?? "all"} />
 
             {postsByYear.size === 0 && <p className="mt-8 text-sm text-white/60">아직 게시글이 없습니다.</p>}
             {[...postsByYear].map(([year, entries]) => (
