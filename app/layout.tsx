@@ -17,7 +17,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
-      <body className="flex min-h-screen flex-col bg-[#0b0b0b] text-white">
+      <body className="flex min-h-screen flex-col">
         <Header />
         <main className="flex flex-1 flex-col">
           {children}

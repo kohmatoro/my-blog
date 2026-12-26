@@ -1,3 +1,15 @@
+export function resolvePostImageSource(src: string | Blob | undefined, slug: string) {
+    if (typeof src !== "string") {
+        return "";
+    }
+
+    if (src.startsWith("/") || src.startsWith("data:") || /^(?:https?:)?\/\//.test(src)) {
+        return src;
+    }
+
+    return `/images/posts/${slug}/${src.replace(/^\.\//, "")}`;
+}
+
 export type ArticleHeading = {
     id: string;
     level: number;

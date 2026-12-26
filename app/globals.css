@@ -4,7 +4,7 @@
 @import "./typeset.css";
 
 :root {
-  --background: #0b0b0b;
+  --background: #0f0f0f;
   --foreground: #ffffff;
 }
 
@@ -13,6 +13,11 @@
   --color-foreground: var(--foreground);
   /* --font-sans: var(--font-geist-sans) */
   /* --font-mono: var(--font-geist-mono); */
+}
+
+@utility site-column {
+  width: min(calc(100% - 32px), clamp(768px, 64vw, 1120px));
+  margin-inline: auto;
 }
 
 body {
@@ -25,6 +30,14 @@ body {
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+.typeset-blog.feed-content {
+  --typeset-size: 15px;
+  --typeset-leading: 1.4;
+  --typeset-flow: 1.25rem;
+  color: rgb(255 255 255 / 90%);
+  font-weight: 400;
 }
 
 .scrollbar-hide::-webkit-scrollbar {

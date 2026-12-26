@@ -1,4 +1,3 @@
-import Container from "./Container"
 import Image from "next/image"
 
 function MailIcon() {
@@ -15,16 +14,14 @@ function GithubIcon() {
 
 export default function Footer() {
     return (
-        <footer className="mt-28 sm:mt-40">
-            <Container>
-                <div className="bg-[#48ad98] px-6 pb-6 pt-6 text-white">
-                    <div className="border-b border-white/70 pb-4">
+        <footer className="bg-[#40a287] pt-8 pb-7 text-white">
+                <div className="site-column">
+                    <div className="border-b border-white/70 pb-3">
                         <Image
                             src="/logo-footer-v3.svg"
                             alt=""
                             width={976}
                             height={49}
-                            sizes="(max-width: 1056px) calc(100vw - 80px), 976px"
                             className="h-auto w-full"
                         />
                     </div>
@@ -40,7 +37,6 @@ export default function Footer() {
                         </p>
                     </div>
                 </div>
-            </Container>
         </footer>
     )
 }
