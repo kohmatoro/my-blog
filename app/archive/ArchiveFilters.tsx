@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { archiveCategories } from "@/lib/categories";
 import styles from "./ArchiveFilters.module.css";
 
@@ -9,6 +9,16 @@ const filters = ["all", ...archiveCategories.map(({ id }) => id)];
 
 export default function ArchiveFilters({ selected }: { selected: string }) {
     const bar = useRef<HTMLElement>(null);
+
+    useEffect(() => {
+        const nav = bar.current;
+        if (!nav) return;
+
+        const frame = requestAnimationFrame(() => {
+            nav.dataset.motion = "true";
+        });
+        return () => cancelAnimationFrame(frame);
+    }, []);
 
     useLayoutEffect(() => {
         const nav = bar.current;

@@ -58,7 +58,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    .bar[data-ready] .marker {
+    .bar[data-motion] .marker {
         transition: transform 340ms cubic-bezier(.2, .85, .25, 1), width 340ms cubic-bezier(.2, .85, .25, 1);
     }
 }
