@@ -64,6 +64,18 @@
 }
 
 @media (pointer: coarse) {
+    .bar[data-motion] .marker {
+        transition: none;
+    }
+
+    .bar[data-ready] .filter[aria-current="page"] {
+        color: #101010;
+    }
+
+    .bar[data-ready] .filter span {
+        mix-blend-mode: normal;
+    }
+
     .filter {
         min-width: 44px;
         height: 44px;
